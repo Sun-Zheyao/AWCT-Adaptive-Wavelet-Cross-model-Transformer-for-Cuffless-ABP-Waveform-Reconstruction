@@ -1,0 +1,16 @@
+{
+  "repository": "Sun-Zheyao/AWCT-Adaptive-Wavelet-Cross-model-Transformer-for-Cuffless-ABP-Waveform-Reconstruction",
+  "tag": "v1.0.0",
+  "assets": [
+    {
+      "name": "awct60k-data.zip",
+      "bytes": 373367426,
+      "sha256": "ef7abace039de866497d161bac9e5e5dc2a67b327282d7834b9b2b24a19c85f8"
+    },
+    {
+      "name": "awct60k-checkpoint.pt",
+      "bytes": 1392920,
+      "sha256": "55b5e46398935ae7a9d1429fe4781f7acc763645e0788aa68e8988d14346d149"
+    }
+  ]
+}

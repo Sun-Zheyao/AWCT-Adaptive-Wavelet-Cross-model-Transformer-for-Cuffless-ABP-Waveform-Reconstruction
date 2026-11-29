@@ -1,0 +1,11 @@
+name: awct-abp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.20
+  - pip
+  - pip:
+      - -c requirements-lock-linux.txt
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.4.1+cu121
+      - -r requirements.txt

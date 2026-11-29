@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+<title id="title">AWCT: from synchronized PPG and ECG to an ABP waveform</title>
+<desc id="desc">Separate adaptive wavelet banks produce six scales per modality. Patch tokens pass through temporal, cross-modal and cross-scale attention, followed by normalized subband routing and a base-plus-detail decoder.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#63889b"/></marker></defs>
+<rect width="1280" height="400" rx="20" fill="#f5f9fc"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#15364b">
+<text x="40" y="48" font-size="25" font-weight="700">AWCT</text><text x="142" y="48" font-size="17" fill="#557284">Physiological structure across modality, scale and time</text>
+<g fill="white" stroke="#d6e2ea" stroke-width="1.5"><rect x="36" y="109" width="154" height="161" rx="12"/><rect x="221" y="109" width="176" height="161" rx="12"/><rect x="428" y="109" width="151" height="161" rx="12"/><rect x="610" y="109" width="240" height="161" rx="12"/><rect x="881" y="109" width="159" height="161" rx="12"/><rect x="1071" y="109" width="173" height="161" rx="12"/></g>
+<g text-anchor="middle" font-size="16" font-weight="700"><text x="113" y="141">Synchronized input</text><text x="309" y="141">Adaptive wavelets</text><text x="503" y="141">Patch tokens</text><text x="730" y="141">Structured attention</text><text x="960" y="141">Subband routing</text><text x="1157" y="141">ABP decoder</text></g>
+<g font-size="14" text-anchor="middle" fill="#557284"><text x="113" y="239">2 channels × 250</text><text x="309" y="190">6 candidate bases</text><text x="309" y="218">A5 · D5 · D4 · D3 · D2 · D1</text><text x="309" y="242">Separate PPG / ECG banks</text><text x="503" y="184">50 positions</text><text x="503" y="209">64 dimensions</text><text x="503" y="239">Modality + scale + time</text><text x="730" y="184">Temporal self-attention</text><text x="730" y="212">Bidirectional PPG ↔ ECG</text><text x="730" y="240">Joint cross-scale attention</text><text x="960" y="185">12 gated streams</text><text x="960" y="214">Normalized fusion</text><text x="1157" y="184">Shared waveform trunk</text><text x="1157" y="212">Base + detail heads</text><text x="1157" y="240">250-point waveform</text></g>
+<path d="M51 184L59 184L66 174L73 191L80 179L88 184L96 184L103 176L111 191L118 181L126 184L135 184L142 173L149 190L157 180L173 184" fill="none" stroke="#078783" stroke-width="2.5"/>
+<path d="M51 207L71 207L76 201L80 215L84 188L89 211L94 207L123 207L128 201L132 215L137 188L142 211L147 207L173 207" fill="none" stroke="#d39137" stroke-width="2"/>
+<g stroke="#63889b" stroke-width="2" marker-end="url(#a)"><path d="M191 190H217"/><path d="M398 190H424"/><path d="M580 190H606"/><path d="M851 190H877"/><path d="M1041 190H1067"/></g>
+<rect x="36" y="303" width="1208" height="60" rx="10" fill="#e7f1f5"/>
+<text x="58" y="328" font-size="14" font-weight="700">Training supervision</text><text x="58" y="349" font-size="13" fill="#557284">Waveform + multiresolution + derivative + waveform endpoints + auxiliary BP head</text>
+<text x="957" y="328" font-size="14" font-weight="700">Waveform-derived endpoints</text><text x="957" y="349" font-size="13" fill="#557284">SBP = max · DBP = min · MAP = mean</text>
+</g></svg>

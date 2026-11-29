@@ -1,0 +1,38 @@
+{
+  "dataset": "AWCT60k derived from MIMIC-BP",
+  "matched_triplets": 60000,
+  "patients": 1102,
+  "modalities": [
+    "ppg",
+    "ecg",
+    "abp"
+  ],
+  "files_per_modality": {
+    "abp": 60000,
+    "ecg": 60000,
+    "ppg": 60000
+  },
+  "signal_shape": [
+    250
+  ],
+  "stored_dtypes": {
+    "float64": 180000
+  },
+  "sampling_hz": 125,
+  "window_seconds": 2,
+  "raw_file_bytes": 383040000,
+  "seed": 2026,
+  "segments_per_split": {
+    "test": 8972,
+    "train": 42017,
+    "val": 9011
+  },
+  "patients_per_split": {
+    "test": 171,
+    "train": 772,
+    "val": 159
+  },
+  "license": "ODbL-1.0",
+  "source_doi": "10.7910/DVN/DBM1NF",
+  "source_version": "2.2"
+}
